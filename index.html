@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thesis MFA Autofill Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; max-width: 400px; margin: auto; }
+        input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; }
+        button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; }
+    </style>
+</head>
+<body>
+
+    <h2>Step 1: Login</h2>
+    <form action="#otp-section">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" autocomplete="username" required>
+        
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required>
+        
+        <button type="submit">Log In</button>
+    </form>
+
+    <hr>
+
+    <h2 id="otp-section">Step 2: MFA Code</h2>
+    <form action="#success">
+        <label for="totp">Enter 6-digit Authenticator Code</label>
+        <input type="text" id="totp" name="totp" autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]*" required>
+        
+        <button type="submit">Verify</button>
+    </form>
+
+</body>
+</html>
